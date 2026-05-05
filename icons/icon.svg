@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="100" fill="#f59e0b"/>
+  <text x="256" y="290" font-size="180" font-family="system-ui,-apple-system,'Hiragino Kaku Gothic ProN',sans-serif" font-weight="900" fill="white" text-anchor="middle">¥</text>
+  <text x="256" y="430" font-size="56" font-family="system-ui,-apple-system,'Hiragino Kaku Gothic ProN',sans-serif" font-weight="700" fill="white" text-anchor="middle" opacity="0.9">配当</text>
+  <text x="256" y="80" font-size="28" font-family="system-ui" fill="white" text-anchor="middle" opacity="0.7">app051</text>
+</svg>

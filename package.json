@@ -1,0 +1,9 @@
+{
+  "name": "okane200-app051",
+  "version": "1.0.0",
+  "private": true,
+  "description": "配当再投資シミュ | お金Note 200本シリーズ",
+  "scripts": {
+    "dev": "echo no-build && python3 -m http.server 8080"
+  }
+}
